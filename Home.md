@@ -2,10 +2,10 @@ Welcome to the SessionManager wiki!
 
 # API
 
--   Register
--   Login
--   Check token
--   Logout
+-   [Register](Register.md)
+-   [Login](Login.md)
+-   [Check token](CheckToken.md)
+-   [Logout](Logout.md)
 
 ##Error codes
 As seen, in all responses have an error code. Those are for a quick check of the response apart from the http response code. Here are the codes:
