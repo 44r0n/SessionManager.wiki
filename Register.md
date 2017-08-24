@@ -59,9 +59,89 @@ Registers a json given user.
         url: "/Register",
         dataType: "json",
         type : "POST",
-        201 : function(r) {
+        409 : function(r) {
           console.log(r);
         }
       });
     ~~~
-    
+
+OR
+
+*   **Code:** 500 CONFLICT <br />
+    **Content:**
+    ~~~json
+    {
+    	"Response": {
+    		"Status": 500,
+    		"Error": -5,
+    		"Description": "Failed decoding json"
+    	}
+    }
+    ~~~
+
+*   **Sample Call:**
+
+    ~~~javascript
+      $.ajax({
+        url: "/Register",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
+OR
+
+*   **Code:** 500 CONFLICT <br />
+    **Content:**
+    ~~~json
+    {
+    	"Response": {
+    		"Status": 500,
+    		"Error": -4,
+    		"Description": "There was an error with the database"
+    	}
+    }
+    ~~~
+
+*   **Sample Call:**
+
+    ~~~javascript
+      $.ajax({
+        url: "/Register",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
+OR
+
+*   **Code:** 500 CONFLICT <br />
+    **Content:**
+    ~~~json
+    {
+    	"Response": {
+    		"Status": 500,
+    		"Error": -4,
+    		"Description": "There was an error with the database"
+    	}
+    }
+    ~~~
+
+*   **Sample Call:**
+
+    ~~~javascript
+      $.ajax({
+        url: "/Register",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
