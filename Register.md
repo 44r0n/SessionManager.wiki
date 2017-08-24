@@ -67,7 +67,7 @@ Registers a json given user.
 
 OR
 
-*   **Code:** 500 CONFLICT <br />
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
     **Content:**
     ~~~json
     {
@@ -94,7 +94,7 @@ OR
 
 OR
 
-*   **Code:** 500 CONFLICT <br />
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
     **Content:**
     ~~~json
     {
@@ -121,7 +121,7 @@ OR
 
 OR
 
-*   **Code:** 500 CONFLICT <br />
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
     **Content:**
     ~~~json
     {
