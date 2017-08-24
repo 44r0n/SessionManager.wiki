@@ -38,6 +38,18 @@ Registers a json given user.
       }
       ~~~
 
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Register",
+        dataType: "json",
+        type : "POST",
+        201 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
 *   **Error Response:**
 
 *   **Code:** 409 CONFLICT <br />
