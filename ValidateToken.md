@@ -36,6 +36,18 @@ Validates a given token.
           }
           ~~~
 
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Token/isValid",
+        dataType: "json",
+        type : "POST",
+        200 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~  
+
 *   **Error Response:**
 
 *   **Code:** 404 NOT FOUND <br />
@@ -53,12 +65,63 @@ Validates a given token.
 *   **Sample Call:**
     ~~~javascript
       $.ajax({
-        url: "/Register",
+        url: "/Token/isValid",
         dataType: "json",
         type : "POST",
-        204 : function(r) {
+        404 : function(r) {
           console.log(r);
         }
       });
     ~~~  
-    
+
+OR
+
+*   **Code:** 400 BAD REQUEST <br />
+    **Content:**
+      ~~~json
+      {
+      	"Response": {
+      		"Status": 400,
+      		"Error": -6,
+      		"Description": "No token was provided"
+      	}
+      }
+      ~~~
+
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Token/isValid",
+        dataType: "json",
+        type : "POST",
+        400 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
+OR
+
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
+    **Content:**
+      ~~~json
+      {
+      	"Response": {
+      		"Status": 500,
+      		"Error": -4,
+      		"Description": "There was an error with the database"
+      	}
+      }
+      ~~~
+
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Token/isValid",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
