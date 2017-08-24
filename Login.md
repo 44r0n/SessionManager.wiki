@@ -37,6 +37,18 @@
         }
         ~~~
 
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Login",
+        dataType: "json",
+        type : "POST",
+        200 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
 *   **Error Response:**
 
 *   **Code:** 404 NOT FOUND <br />
@@ -54,10 +66,63 @@
 *   **Sample Call:**
     ~~~javascript
       $.ajax({
-        url: "/Register",
+        url: "/Login",
         dataType: "json",
         type : "POST",
-        200 : function(r) {
+        400 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
+OR
+
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
+    **Content:**
+      ~~~json
+      {
+      	"Response": {
+      		"Status": 500,
+      		"Error": -4,
+      		"Description": "There was an error with the database"
+      	}
+      }
+      ~~~
+
+*   **Sample Call:**
+    ~~~javascript
+      $.ajax({
+        url: "/Login",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
+          console.log(r);
+        }
+      });
+    ~~~
+
+OR
+
+*   **Code:** 500 INTERNAL SERVER ERROR <br />
+    **Content:**
+    ~~~json
+    {
+    	"Response": {
+    		"Status": 500,
+    		"Error": -5,
+    		"Description": "Failed decoding json"
+    	}
+    }
+    ~~~
+
+*   **Sample Call:**
+
+    ~~~javascript
+      $.ajax({
+        url: "/Login",
+        dataType: "json",
+        type : "POST",
+        500 : function(r) {
           console.log(r);
         }
       });
