@@ -4,7 +4,7 @@ Welcome to the SessionManager wiki!
 
 -   [Register](Register)
 -   [Login](Login)
--   [Check token](CheckToken)
+-   [Validate token](ValidateToken)
 -   [Logout](Logout)
 
 ## Error codes
