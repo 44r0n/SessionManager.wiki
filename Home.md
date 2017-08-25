@@ -7,7 +7,7 @@ Welcome to the SessionManager wiki!
 -   [Check token](CheckToken)
 -   [Logout](Logout)
 
-##Error codes
+## Error codes
 As seen, in all responses have an error code. Those are for a quick check of the response apart from the http response code. Here are the codes:
 
 | Code     | Description     |
